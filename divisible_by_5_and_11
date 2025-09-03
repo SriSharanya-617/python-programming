@@ -1,0 +1,6 @@
+def divisible(num):
+    if (num%5==0 and num%11==0):
+        print("divsible")
+    else:
+        print("not divisible")
+divisible(55)
